@@ -1,0 +1,78 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./output.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-900 flex items-center justify-center min-h-screen">
+
+    <div id="calculator" class="bg-gray-800 p-6 rounded-2xl shadow-lg w-full max-w-xs">
+    
+    <!-- Toggle Button -->
+    <div class="flex justify-between items-center mb-4">
+        <button id="toggleMode" class="bg-gray-700 text-white px-3 py-2 rounded-lg hover:bg-gray-600">
+            MODE
+        </button>
+        <input type="text" placeholder="0"
+            class="bg-gray-700 text-white text-right text-2xl p-4 rounded-lg w-2/3 outline-none" readonly>
+    </div>
+
+    <!-- Scientific Buttons (Hidden by default) -->
+    <div id="scientificKeys" class="grid grid-cols-4 gap-2 mb-3 hidden">
+        <button class="bg-gray-700 hover:bg-gray-600 py-2 rounded-lg font-semibold">(</button>
+        <button class="bg-gray-700 hover:bg-gray-600 py-2 rounded-lg font-semibold">)</button>
+        <button class="bg-gray-700 hover:bg-gray-600 py-2 rounded-lg font-semibold">√</button>
+        <button class="bg-gray-700 hover:bg-gray-600 py-2 rounded-lg font-semibold">^</button>
+    </div>
+
+    <!-- Basic Calculator Buttons -->
+
+    <!-- Row - 1 -->
+    <div class="grid grid-cols-4 gap-3 mb-3">
+        <button class="bg-red-500 hover:bg-red-600 py-3 rounded-lg font-semibold">AC</button>
+        <button class="bg-orange-500 hover:bg-orange-600 py-3 rounded-lg font-semibold">DEL</button>
+        <button class="bg-gray-600 hover:bg-gray-500 py-3 rounded-lg font-semibold">%</button>
+        <button class="bg-blue-500 hover:bg-blue-600 py-3 rounded-lg font-semibold">/</button>
+    </div>
+
+    <!-- Row - 2 -->
+    <div class="grid grid-cols-4 gap-3 mb-3">
+        <button class="bg-gray-700 hover:bg-gray-600 py-3 rounded-lg font-semibold">7</button>
+        <button class="bg-gray-700 hover:bg-gray-600 py-3 rounded-lg font-semibold">8</button>
+        <button class="bg-gray-700 hover:bg-gray-600 py-3 rounded-lg font-semibold">9</button>
+        <button class="bg-blue-500 hover:bg-blue-600 py-3 rounded-lg font-semibold">*</button>
+    </div>
+
+    <!-- Row - 3 -->
+    <div class="grid grid-cols-4 gap-3 mb-3">
+        <button class="bg-gray-700 hover:bg-gray-600 py-3 rounded-lg font-semibold">4</button>
+        <button class="bg-gray-700 hover:bg-gray-600 py-3 rounded-lg font-semibold">5</button>
+        <button class="bg-gray-700 hover:bg-gray-600 py-3 rounded-lg font-semibold">6</button>
+        <button class="bg-blue-500 hover:bg-blue-600 py-3 rounded-lg font-semibold">-</button>
+    </div>
+
+    <!-- Row - 4 -->
+    <div class="grid grid-cols-4 gap-3 mb-3">
+        <button class="bg-gray-700 hover:bg-gray-600 py-3 rounded-lg font-semibold">1</button>
+        <button class="bg-gray-700 hover:bg-gray-600 py-3 rounded-lg font-semibold">2</button>
+        <button class="bg-gray-700 hover:bg-gray-600 py-3 rounded-lg font-semibold">3</button>
+        <button class="bg-blue-500 hover:bg-blue-600 py-3 rounded-lg font-semibold">+</button>
+    </div>
+
+    <!-- Row - 5 -->
+    <div class="grid grid-cols-4 gap-3">
+        <button class="bg-gray-700 hover:bg-gray-600 py-3 rounded-lg font-semibold">00</button>
+        <button class="bg-gray-700 hover:bg-gray-600 py-3 rounded-lg font-semibold">0</button>
+        <button class="bg-gray-700 hover:bg-gray-600 py-3 rounded-lg font-semibold">.</button>
+        <button class="bg-green-500 hover:bg-green-600 py-3 rounded-lg font-semibold">=</button>
+    </div>
+
+</div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
